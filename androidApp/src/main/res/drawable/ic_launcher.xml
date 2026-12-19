@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Иконка приложения: знак «Каптёрки» (домик с гайкой) на жёлтом -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="96" android:viewportHeight="96">
+    <path android:fillColor="#FFC21A" android:pathData="M22,0h52a22,22 0,0 1,22 22v52a22,22 0,0 1,-22 22H22A22,22 0,0 1,0 74V22A22,22 0,0 1,22 0z"/>
+    <group android:scaleX="0.62" android:scaleY="0.62" android:pivotX="48" android:pivotY="50">
+        <path android:fillColor="#1E1B16" android:strokeColor="#1E1B16" android:strokeWidth="14" android:strokeLineJoin="round" android:pathData="M48,15L81,42V81H15V42Z"/>
+        <path android:fillColor="#FFC21A" android:strokeColor="#FFC21A" android:strokeWidth="5" android:strokeLineJoin="round" android:pathData="M48,40L61,47.5V62.5L48,70L35,62.5V47.5Z"/>
+        <path android:fillColor="#1E1B16" android:pathData="M41,55a7,7 0,1 0,14 0a7,7 0,1 0,-14 0"/>
+    </group>
+</vector>
